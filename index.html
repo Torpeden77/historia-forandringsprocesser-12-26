@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Historia 1b – Förändringsprocesser (seminarium)</title>
+<meta name="claude:search" content="Studiesida i historia för gymnasiet inför ett seminarium om förändringsprocesser. Flikar med instruktionsfilmer, förklaringsmodeller, epoker, industrialisering och demokratisering, långa förändringsprocesser, källkritik, seminariefrågor med svar på E-, C- och A-nivå, flashcards, quiz och övning med timer.">
+<meta name="color-scheme" content="light">
+<style>
+:root{--bg:#f6f3ee;--card:#fff;--ink:#1f2328;--muted:#5b6470;--line:#e4ddd2;--accent:#8a3b12;--accent2:#1d5c63;--e:#2e7d32;--c:#1565c0;--a:#6a1b9a;--soft:#fbf7f1}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:17px}
+header{background:linear-gradient(135deg,#5a2a0e,#8a3b12 55%,#1d5c63);color:#fff;padding:22px 18px 16px}
+header h1{margin:0 0 4px;font-size:1.55rem}
+header p{margin:0;opacity:.9;font-size:.95rem}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;padding:6px 8px}
+nav button{flex:0 0 auto;border:0;background:transparent;padding:9px 12px;border-radius:10px;font:inherit;font-size:.93rem;color:var(--muted);cursor:pointer;white-space:nowrap}
+nav button.on{background:var(--accent);color:#fff}
+main{max-width:980px;margin:0 auto;padding:18px 14px 80px}
+section{display:none}section.on{display:block}
+h2{font-size:1.35rem;margin:6px 0 12px;color:var(--accent)}
+h3{font-size:1.1rem;margin:18px 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.pill{display:inline-block;font-size:.75rem;padding:2px 8px;border-radius:99px;background:#eee;margin-right:6px;font-weight:600}
+.must{background:#ffe1d2;color:#8a3b12}.maybe{background:#e3eef0;color:#1d5c63}
+.film{display:flex;gap:12px;align-items:flex-start}
+.film input{width:22px;height:22px;margin-top:4px;flex:0 0 auto}
+.film a.btn{margin-top:8px}
+a.btn,button.btn{display:inline-block;background:var(--accent2);color:#fff;text-decoration:none;padding:8px 14px;border-radius:10px;border:0;font:inherit;font-size:.92rem;cursor:pointer}
+button.btn.alt{background:#fff;color:var(--accent2);border:1px solid var(--accent2)}
+.bar{height:12px;background:#eee;border-radius:99px;overflow:hidden;margin:6px 0 2px}.bar>div{height:100%;background:var(--accent2);width:0;transition:width .3s}
+.mem{font-size:2.1rem;line-height:1;margin-right:6px}
+.memo{background:var(--soft);border-left:4px solid var(--accent);padding:10px 12px;border-radius:8px;margin:10px 0}
+.lvl{border-radius:10px;padding:10px 12px;margin:8px 0;border:1px solid}
+.lvl.E{border-color:#a5d6a7;background:#f1f8f1}.lvl.C{border-color:#90caf9;background:#eef5fd}.lvl.A{border-color:#ce93d8;background:#f8eefa}
+.lvl b.tag{display:inline-block;width:26px;height:26px;border-radius:50%;color:#fff;text-align:center;line-height:26px;margin-right:8px}
+.E b.tag{background:var(--e)}.C b.tag{background:var(--c)}.A b.tag{background:var(--a)}
+table{border-collapse:collapse;width:100%;font-size:.93rem}td,th{border:1px solid var(--line);padding:7px 8px;vertical-align:top;text-align:left}th{background:var(--soft)}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:10px 0;padding:0}
+details>summary{cursor:pointer;padding:13px 16px;font-weight:600;list-style:none}
+details>summary::before{content:"▸ ";color:var(--accent)}details[open]>summary::before{content:"▾ "}
+details>div{padding:0 16px 14px}
+.side{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.side{grid-template-columns:1fr}}
+.pro{background:#f1f8f1;border-radius:10px;padding:10px}.con{background:#fdf0ec;border-radius:10px;padding:10px}
+.small{font-size:.88rem;color:var(--muted)}
+.fc{perspective:1000px;height:210px;cursor:pointer;max-width:520px;margin:10px auto}
+.fc .in{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.fc.flip .in{transform:rotateY(180deg)}
+.fc .f,.fc .b{position:absolute;inset:0;backface-visibility:hidden;border-radius:16px;display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;border:1px solid var(--line)}
+.fc .f{background:#fff;font-size:1.35rem;font-weight:700;color:var(--accent)}
+.fc .b{background:var(--soft);transform:rotateY(180deg);font-size:1rem}
+.center{text-align:center}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:#fff;font:inherit;cursor:pointer}
+.opt.ok{background:#e6f4e7;border-color:#66bb6a}.opt.no{background:#fde8e4;border-color:#ef9a9a}
+.timer{font-size:3rem;font-weight:800;text-align:center;font-variant-numeric:tabular-nums;color:var(--accent2)}
+.chk label{display:block;padding:5px 0}
+.tl{overflow-x:auto}
+.quote{font-style:italic;background:#fff8e6;border-radius:8px;padding:8px 12px;margin:6px 0}
+.phr{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:99px;padding:5px 11px;margin:3px;font-size:.92rem}
+</style>
+</head>
+<body>
+<header>
+<h1>📜 Historia 1b – Förändringsprocesser</h1>
+<p>Förberedelse inför seminariet: du argumenterar i par om förändringsprocesser. Börja med filmerna och gå sedan flik för flik.</p>
+</header>
+<nav id="nav"></nav>
+<main>
+
+<!-- 1 FILMER -->
+<section id="filmer">
+<h2>🎬 1. Filmer – börja här</h2>
+<p>Titta på de som är märkta <span class="pill must">Måste</span> först (ca 50 min totalt). Bocka av allt eftersom. Efter varje film står det vilken flik du ska läsa sedan.</p>
+<div class="card"><b>Din framsteg:</b> <span id="prog">0</span><div class="bar"><div id="progbar"></div></div></div>
+<div id="filmlist"></div>
+</section>
+
+<!-- 2 PLAN & BEDÖMNING -->
+<section id="plan">
+<h2>🗓️ 2. Plan och så bedöms du</h2>
+<div class="card">
+<h3 style="margin-top:0">Plugga-plan (provet är om 1–2 dagar)</h3>
+<table>
+<tr><th>Pass</th><th>Vad</th><th>Tid</th></tr>
+<tr><td>1</td><td>Film 1–3 (epoker, förändring/kontinuitet, aktör/struktur) → läs <b>Verktygslådan</b></td><td>35 min</td></tr>
+<tr><td>2</td><td>Film 4–6 (industrialisering, demokrati, imperialism) → läs område <b>B</b> i <b>Områden</b></td><td>40 min</td></tr>
+<tr><td>☕</td><td>Paus</td><td>10 min</td></tr>
+<tr><td>3</td><td>Film 7 (källkritik) → läs område <b>A, C och D</b></td><td>35 min</td></tr>
+<tr><td>4</td><td><b>Argument</b>-fliken: läs 4–5 seminariefrågor och fraserna</td><td>25 min</td></tr>
+<tr><td>5</td><td><b>Flashcards</b> + <b>Quiz</b></td><td>15 min</td></tr>
+<tr><td>6</td><td><b>Öva seminarium</b> högt med en förälder/kompis (2–3 frågor)</td><td>20 min</td></tr>
+</table>
+<p class="small">Hinner du bara en sak: titta på Måste-filmerna och öva tre frågor högt i Öva-fliken. På ett seminarium är det det du <i>säger</i> som bedöms.</p>
+</div>
+
+<div class="card">
+<h3 style="margin-top:0">Bedömningen – översatt till vad du ska SÄGA</h3>
+<p>Skillnaden mellan E, C och A handlar nästan aldrig om hur mycket fakta du kan, utan om <b>hur du resonerar</b>.</p>
+<div class="lvl E"><b class="tag">E</b><b>Översiktligt:</b> Berätta vad som hände, en orsak och en konsekvens. Nämn en person och vad hen betydde. Ge ett enkelt exempel på hur det påverkar idag. Använd några begrepp (t.ex. <i>industrialisering, urbanisering</i>). Säg något om en källa: ”den här källan är skriven av … så den kan vara partisk (tendens)”.</div>
+<div class="lvl C"><b class="tag">C</b><b>Utförligt + jämför och välj:</b> Flera orsaker och konsekvenser, kopplade till varandra. <b>Jämför två tolkningar</b> och <b>välj en</b> (”jag tycker X förklarar mest, eftersom …”). Dra en <i>välgrundad</i> slutsats om framtiden. Använd källkritiska kriterier och säg att en källa kan tolkas på olika sätt.</div>
+<div class="lvl A"><b class="tag">A</b><b>Utförligt och nyanserat:</b> Som C, men du väger för- och nackdelar i ditt val (”X förklarar mest, men Y behövs för att förklara …”). Visa <b>komplexa samband</b> dåtid–nutid och <b>argumentera för och emot</b> hur de hänger ihop. Skilj på kort och lång sikt, olika grupper (klass, kön, etnicitet) och visa att svaret beror på perspektiv.</div>
+<div class="memo"><span class="mem">🪜</span><b>Minnesbild – trappan:</b> E = du står på första steget och <i>beskriver</i> utsikten. C = du går upp ett steg och <i>väljer</i> den bästa utsikten och säger varför. A = du står högst upp, ser <i>alla håll</i> och förklarar varför valet beror på var man står.</div>
+</div>
+
+<div class="card">
+<h3 style="margin-top:0">Seminarietips</h3>
+<ul>
+<li><b>Lyssna och bygg vidare</b> på det din partner säger – det visar att du kan resonera, inte bara rabbla.</li>
+<li>Ha med en <b>person</b>, en <b>nutidskoppling</b> och en <b>framtidsslutsats</b> i varje fråga – de står i kriterierna.</li>
+<li>Säg <b>begreppen högt</b> (aktörsperspektiv, kontinuitet, tendens …). Läraren lyssnar efter dem.</li>
+<li>Det är okej att du och din partner tycker olika. Bra seminarier har just det.</li>
+</ul>
+</div>
+</section>
+
+<!-- 3 VERKTYGSLÅDA -->
+<section id="verktyg">
+<h2>🧰 3. Verktygslådan – så resonerar en historiker</h2>
+<p>De här verktygen kan du använda på <b>alla</b> seminariefrågor. Lär dig dem först.</p>
+
+<div class="card">
+<h3 style="margin-top:0"><span class="mem">🌊</span>Förändring och kontinuitet</h3>
+<p><b>Förändring</b> = något blir annorlunda. <b>Kontinuitet</b> = något består över tid.</p>
+<div class="memo"><b>Minnesbild – floden:</b> Ytan rör sig snabbt (vågor = händelser, t.ex. en revolution), men botten ligger stilla länge (kontinuitet, t.ex. att kvinnor gör mest obetalt hemarbete). Fråga alltid: <i>Vad förändrades – och vad låg kvar på botten?</i></div>
+<p>Exempel: Industrialiseringen förändrade arbete och boende enormt, men klasskillnader och könsmönster fanns kvar länge. Demokratin 1921 var en stor förändring, men samer, ”fattighjon” och personer i konkurs fick fortfarande inte alltid rösta.</p>
+</div>
+
+<div class="card">
+<h3 style="margin-top:0"><span class="mem">♟️</span>Aktör eller struktur?</h3>
+<div class="side">
+<div class="pro"><b>Aktörsperspektiv</b><br>Människor och grupper som gör val driver historien. <br><i>Ex: Branting och rösträttsrörelsen drev fram demokratin.</i></div>
+<div class="con"><b>Strukturperspektiv</b><br>Stora system (ekonomi, teknik, geografi, befolkning) styr vad som är möjligt.<br><i>Ex: Industrialiseringen skapade en arbetarklass som krävde makt – demokratin ”måste” komma.</i></div>
+</div>
+<div class="memo"><b>Minnesbild – schackspelet:</b> Spelarna (aktörer) väljer drag, men brädet och reglerna (strukturer) bestämmer vilka drag som går. A-nivå: ”Båda behövs – strukturen gjorde förändringen möjlig, aktörerna avgjorde <i>när</i> och <i>hur</i>.”</div>
+</div>
+
+<div class="card">
+<h3 style="margin-top:0"><span class="mem">⚙️</span>Materialism eller idealism?</h3>
+<p><b>Materialism:</b> ekonomi, teknik och resurser driver förändring (Karl Marx). <b>Idealism:</b> idéer, religion och tankar driver förändring (t.ex. upplysningens idéer om frihet, Max Weber om protestantismen).</p>
+<div class="memo"><b>Minnesbild – motorn och ratten:</b> Materialisten säger att motorn (pengar, maskiner) driver bilen. Idealisten säger att ratten (idéerna) bestämmer vart den åker.</div>
+</div>
+
+<div class="card">
+<h3 style="margin-top:0"><span class="mem">🧩</span>SPEKT – sortera orsaker</h3>
+<table>
+<tr><th>S</th><td>Sociala (klass, befolkning, familj, kön)</td></tr>
+<tr><th>P</th><td>Politiska (stat, lagar, krig, makt)</td></tr>
+<tr><th>E</th><td>Ekonomiska (handel, kapital, arbete)</td></tr>
+<tr><th>K</th><td>Kulturella/idémässiga (religion, ideologier, upplysningen)</td></tr>
+<tr><th>T</th><td>Tekniska (ångmaskin, järnväg, internet)</td></tr>
+</table>
+<p>Lägg också till: <b>kort sikt / lång sikt</b> och <b>för vem?</b> (en förändring kan vara bra för en grupp och dålig för en annan).</p>
+</div>
+
+<div class="card">
+<h3 style="margin-top:0"><span class="mem">👓</span>Perspektiv – vems historia?</h3>
+<p>Kursplanen nämner <b>social bakgrund, etnicitet, generation, kön och sexualitet</b>. Ta på dig olika ”glasögon”: Hur upplevde en fabriksägare, en arbetarkvinna, en kolonialiserad person i Kongo, eller en ung person industrialiseringen?</p>
+</div>
+
+<div class="card">
+<h3 style="margin-top:0"><span class="mem">⚖️</span>Jämföra tolkningar och förorda en (C/A-verktyget)</h3>
+<ol>
+<li><b>Tolkning 1</b> säger … (eftersom …)</li>
+<li><b>Tolkning 2</b> säger … (eftersom …)</li>
+<li><b>Jag förordar</b> tolkning … eftersom den förklarar …</li>
+<li><b>(A)</b> Men den missar … så den behöver kompletteras med … Vilken tolkning man väljer beror på om man tittar på kort eller lång sikt / vilken grupp man fokuserar på.</li>
+</ol>
+</div>
+</section>
+
+<!-- 4 OMRÅDEN -->
+<section id="omraden">
+<h2>🗺️ 4. Områden – fakta och minnesbilder</h2>
+<div id="areas"></div>
+</section>
+
+<!-- 5 PERSONER -->
+<section id="personer">
+<h2>👤 5. Personer att nämna</h2>
+<p>Kriterierna kräver att du förklarar <b>enskilda personers betydelse</b>. Ställ alltid frågan: <i>Hade det hänt ändå utan hen?</i> (aktör eller struktur?)</p>
+<div class="grid" id="people"></div>
+</section>
+
+<!-- 6 ARGUMENT -->
+<section id="argument">
+<h2>💬 6. Argumentverkstad – seminariefrågor</h2>
+<p>Varje fråga har två ståndpunkter, sedan svar på E-, C- och A-nivå. Öva på att säga A-svaret med egna ord.</p>
+<div class="card">
+<h3 style="margin-top:0">Fraser som lyfter dig</h3>
+<div id="phrases"></div>
+</div>
+<div id="questions"></div>
+</section>
+
+<!-- 7 KÄLLOR -->
+<section id="kallor">
+<h2>🔍 7. Källor och källkritik</h2>
+<div class="card">
+<h3 style="margin-top:0">Två sorters källor</h3>
+<div class="side">
+<div class="pro"><b>Kvarleva</b> – en rest från det förflutna som visar något direkt (verktyg, lag, skattelängd, fabriksbyggnad). Den ”berättar” inte, den <i>är</i> en del av det som hände.</div>
+<div class="con"><b>Berättande källa</b> – någon berättar om något (dagbok, brev, tidningsartikel, memoarer). Måste granskas hårdare.</div>
+</div>
+<p class="small">Samma källa kan vara båda: ett utvandrarbrev <i>berättar</i> om livet i USA men är en <i>kvarleva</i> av hur en utvandrare tänkte och skrev.</p>
+</div>
+<div class="card">
+<h3 style="margin-top:0">De fyra kriterierna – <span style="color:var(--accent)">ÄTBT</span></h3>
+<table>
+<tr><th>Kriterium</th><th>Fråga</th><th>Minnesbild</th></tr>
+<tr><td><b>Äkthet</b></td><td>Är källan det den utger sig för att vara?</td><td>🔎 Förfalskad tavla</td></tr>
+<tr><td><b>Tid</b> (samtidighet)</td><td>Hur långt efter händelsen skapades den? Ju närmare, desto bättre.</td><td>⏱️ Färsk mjölk</td></tr>
+<tr><td><b>Beroende</b></td><td>Är den skriven ur första hand, eller har den kopierat någon annan?</td><td>🗣️ Viskleken</td></tr>
+<tr><td><b>Tendens</b></td><td>Har upphovspersonen ett intresse av att vinkla?</td><td>🎭 Reklam</td></tr>
+</table>
+<div class="memo"><b>Viktigt för C/A:</b> En partisk källa är inte värdelös! En fabriksägares tal om nöjda arbetare säger kanske lite om arbetarna – men mycket om hur fabriksägare ville att andra skulle se dem. Det kallas att källan är <b>relevant för en annan fråga</b>. Säg: ”Källan kan tolkas på två sätt …”</div>
+</div>
+<div class="card">
+<h3 style="margin-top:0">Vems röst saknas?</h3>
+<p>De flesta skrivna källor före 1900 är skrivna av rika, utbildade män. Kvinnor, fattiga, slavar och kolonialiserade folk syns ofta bara i andras texter. Historiker använder därför också domstolsprotokoll, kyrkböcker, sånger, brev, bilder och arkeologi. <b>Seminariemening:</b> ”Vi måste komma ihåg att källorna oftast visar den mäktiga gruppens perspektiv, så bilden kan vara skev.”</p>
+</div>
+<h3>Övningskällor</h3>
+<div id="sources"></div>
+</section>
+
+<!-- 8 FLASHCARDS -->
+<section id="flash">
+<h2>🃏 8. Flashcards – begrepp</h2>
+<p class="center small">Klicka på kortet för att vända.</p>
+<div class="fc" id="fc" onclick="this.classList.toggle('flip')"><div class="in"><div class="f" id="fcf"></div><div class="b" id="fcb"></div></div></div>
+<p class="center"><button class="btn alt" onclick="fcMove(-1)">◀ Förra</button> <span id="fcn"></span> <button class="btn alt" onclick="fcMove(1)">Nästa ▶</button> <button class="btn" onclick="fcShuffle()">🔀 Blanda</button></p>
+</section>
+
+<!-- 9 QUIZ -->
+<section id="quiz">
+<h2>❓ 9. Quiz</h2>
+<div class="card"><b>Poäng:</b> <span id="qscore">0</span> / <span id="qtot">0</span> <button class="btn alt" style="float:right" onclick="buildQuiz()">Börja om</button></div>
+<div id="qbox"></div>
+</section>
+
+<!-- 10 ÖVA -->
+<section id="ova">
+<h2>🎤 10. Öva seminarium</h2>
+<div class="card">
+<p>Dra en fråga, förbered dig i 2 minuter, prata sedan i 3 minuter. Allra bäst: öva med en förälder eller kompis som spelar din seminariepartner och använder följdfrågorna nedan.</p>
+<p class="center"><button class="btn" onclick="draw()">🎲 Dra en fråga</button></p>
+<div id="drawn" class="memo" style="display:none;font-size:1.15rem;font-weight:600"></div>
+<div class="timer" id="clock">0:00</div>
+<p class="center"><button class="btn alt" onclick="startT(120)">2 min förberedelse</button> <button class="btn alt" onclick="startT(180)">3 min prata</button> <button class="btn alt" onclick="stopT()">Stopp</button></p>
+</div>
+<div class="card">
+<h3 style="margin-top:0">Till partnern: följdfrågor att ställa</h3>
+<ul>
+<li>Varför tror du det? Vilken är den <b>viktigaste</b> orsaken?</li>
+<li>Finns det en <b>annan förklaring</b>? Varför väljer du inte den?</li>
+<li>Var det samma för alla? Hur var det för kvinnor / arbetare / koloniserade?</li>
+<li>Vad hade hänt utan den här personen?</li>
+<li>Vad betyder det här för oss <b>idag</b>? Och i <b>framtiden</b>?</li>
+<li>Hur vet vi det? Vilka källor finns – och kan man lita på dem?</li>
+</ul>
+</div>
+<div class="card chk">
+<h3 style="margin-top:0">Bocka av efter du pratat – fick du med …</h3>
+<label><input type="checkbox"> Orsak <b>och</b> konsekvens (E)</label>
+<label><input type="checkbox"> En person och hens betydelse (E)</label>
+<label><input type="checkbox"> Koppling till nutiden (E)</label>
+<label><input type="checkbox"> Minst tre historiska begrepp (E)</label>
+<label><input type="checkbox"> Två tolkningar jämförda – och valde en med motivering (C)</label>
+<label><input type="checkbox"> Välgrundad slutsats om framtiden (C)</label>
+<label><input type="checkbox"> Något om källor eller vems perspektiv som syns (C)</label>
+<label><input type="checkbox"> Vägde för och emot i mitt val / ”det beror på perspektiv” (A)</label>
+<label><input type="checkbox"> Kort sikt vs lång sikt, och olika grupper (A)</label>
+<label><input type="checkbox"> Byggde vidare på det partnern sa (seminarieförmåga)</label>
+</div>
+</section>
+
+</main>
+
+<script>
+const TABS=[["filmer","🎬 Filmer"],["plan","🗓️ Plan & bedömning"],["verktyg","🧰 Verktygslåda"],["omraden","🗺️ Områden"],["personer","👤 Personer"],["argument","💬 Argument"],["kallor","🔍 Källor"],["flash","🃏 Flashcards"],["quiz","❓ Quiz"],["ova","🎤 Öva"]];
+const nav=document.getElementById('nav');
+function show(id){document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===id));nav.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.id===id));history.replaceState(null,'','#'+id);window.scrollTo(0,0)}
+TABS.forEach(([id,t])=>{const b=document.createElement('button');b.textContent=t;b.dataset.id=id;b.onclick=()=>show(id);nav.appendChild(b)});
+
+/* FILMER */
+const FILMS=[
+{t:"Vad är historiska epoker och periodisering?",who:"Johan Vickberg (Blå ugglan), 8:24",m:1,u:"https://www.so-rummet.se/content/vad-ar-historiska-epoker-och-periodisering",d:"Varför vi delar in historien i epoker, Kinas sätt att periodisera och varför vi fick ordet ”vikingatid”.",next:"Område A"},
+{t:"Förändring, kontinuitet och revolution",who:"Tobias Kjellström, 6:45",m:1,u:"https://www.so-rummet.se/content/anvandning-av-begreppen-forandring-kontinuitet-och-revolution",d:"De viktigaste begreppen för hela seminariet.",next:"Verktygslådan"},
+{t:"Aktörsperspektiv vs strukturperspektiv",who:"Andreas Krenz, 6:04",m:1,u:"https://www.so-rummet.se/content/historiesyn-del-2-aktorsperspektiv-vs-strukturperspektiv-aktorer-och-strukturer-som-historiens-drivkrafter",d:"Är det människor eller stora system som driver historien? Kärnan i C/A-resonemang.",next:"Verktygslådan"},
+{t:"Industrialiseringen i Sverige",who:"Mattias Nylander, 5:56",m:1,u:"https://www.so-rummet.se/content/industrialiseringen-i-sverige",d:"Förutsättningar och följder av Sveriges industrialisering.",next:"Område B"},
+{t:"Demokratins genombrott",who:"Riksdagen (YouTube)",m:1,u:"https://www.youtube.com/watch?v=WcdnmZXJ_HM",d:"Hur Sverige fick allmän och lika rösträtt.",next:"Område B"},
+{t:"Kortfattat om imperialismen – orsaker och konsekvenser",who:"Mattias Nylander, 5:14",m:1,u:"https://www.so-rummet.se/content/kortfattat-om-imperialismen-orsaker-och-konsekvenser",d:"Kolonialism och imperialism – varför Europa tog makten över stora delar av världen.",next:"Område B"},
+{t:"De källkritiska kriterierna",who:"Andreas Krenz, 11:13",m:1,u:"https://www.so-rummet.se/content/kallkritik-i-historia-del-4-de-kallkritiska-kriterierna",d:"Oberoende, tendens, äkthet och tid.",next:"Källor"},
+{t:"Industriella revolutionen på tio minuter",who:"Frans Hansson Bratteberg, 10:35",m:0,u:"https://www.so-rummet.se/content/industriella-revolutionen-pa-tio-minuter",d:"Europa och Sverige ur olika perspektiv.",next:"Område B"},
+{t:"Historiska förklaringar – varför hände en viss sak?",who:"Joakim Wendell, 16:40",m:0,u:"https://www.so-rummet.se/content/historiska-forklaringar-varfor-hande-en-viss-sak-och-inte-nagot-annat",d:"Olika sätt att förklara historiska händelser – bra för att jämföra tolkningar.",next:"Argument"},
+{t:"Orsaker och konsekvenser – en modell för analys",who:"Mattias Axelsson, 10:59",m:0,u:"https://www.so-rummet.se/content/orsaker-och-konsekvenser-en-historisk-modell-analys",d:"Ett sätt att strukturera ditt resonemang.",next:"Argument"}
+];
+function store(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||'null');localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}}
+let seen=store('hist-seen')||{};
+function renderFilms(){const el=document.getElementById('filmlist');el.innerHTML='';FILMS.forEach((f,i)=>{const c=document.createElement('div');c.className='card film';c.innerHTML=`<input type="checkbox" ${seen[i]?'checked':''} aria-label="Sett"><div><span class="pill ${f.m?'must':'maybe'}">${f.m?'Måste':'Om du hinner'}</span><b>${i+1}. ${f.t}</b><div class="small">${f.who}</div><div>${f.d}</div><div class="small">Sedan: <b>${f.next}</b></div><a class="btn" href="${f.u}" target="_blank" rel="noopener">▶ Titta</a></div>`;c.querySelector('input').onchange=e=>{seen[i]=e.target.checked;store('hist-seen',seen);prog()};el.appendChild(c)});prog()}
+function prog(){const n=FILMS.filter((f,i)=>seen[i]).length;document.getElementById('prog').textContent=n+' av '+FILMS.length+' filmer sedda';document.getElementById('progbar').style.width=(n/FILMS.length*100)+'%'}
+renderFilms();
+
+/* OMRÅDEN */
+const AREAS=[
+{k:"A",t:"Epokindelningen – och varför den är en konstruktion",h:`
+<div class="tl"><svg viewBox="0 0 900 150" width="100%" style="min-width:680px" font-family="system-ui" font-size="12">
+<line x1="20" y1="70" x2="880" y2="70" stroke="#5b6470" stroke-width="2"/>
+<g><rect x="20" y="45" width="120" height="50" rx="8" fill="#d7ccc8"/><text x="80" y="66" text-anchor="middle" font-weight="700">Förhistorisk tid</text><text x="80" y="82" text-anchor="middle">före ca 3200 f.Kr</text></g>
+<g><rect x="145" y="45" width="130" height="50" rx="8" fill="#ffe0b2"/><text x="210" y="66" text-anchor="middle" font-weight="700">Forntiden</text><text x="210" y="82" text-anchor="middle">flodkulturer, skrift</text></g>
+<g><rect x="280" y="45" width="140" height="50" rx="8" fill="#fff59d"/><text x="350" y="66" text-anchor="middle" font-weight="700">Antiken</text><text x="350" y="82" text-anchor="middle">ca 800 f.Kr–476 e.Kr</text></g>
+<g><rect x="425" y="45" width="160" height="50" rx="8" fill="#c5e1a5"/><text x="505" y="66" text-anchor="middle" font-weight="700">Medeltiden</text><text x="505" y="82" text-anchor="middle">ca 500–1500</text></g>
+<g><rect x="590" y="45" width="140" height="50" rx="8" fill="#b3e5fc"/><text x="660" y="66" text-anchor="middle" font-weight="700">Renässansen</text><text x="660" y="82" text-anchor="middle">ca 1350–1600</text></g>
+<g><rect x="735" y="45" width="145" height="50" rx="8" fill="#d1c4e9"/><text x="807" y="66" text-anchor="middle" font-weight="700">Upplysningen</text><text x="807" y="82" text-anchor="middle">1700-talet</text></g>
+<text x="80" y="118" text-anchor="middle">🦴 stenyxa</text><text x="210" y="118" text-anchor="middle">📜 lertavla</text><text x="350" y="118" text-anchor="middle">🏛️ pelare</text><text x="505" y="118" text-anchor="middle">🏰 borg + kyrka</text><text x="660" y="118" text-anchor="middle">🎨 Mona Lisa</text><text x="807" y="118" text-anchor="middle">💡 glödlampa i huvudet</text>
+<text x="505" y="30" text-anchor="middle" fill="#8a3b12">I Sverige: vikingatid ca 800–1050, medeltid ca 1050–1521</text>
+</svg></div>
+<h3>Vad kännetecknar epokerna?</h3>
+<table>
+<tr><th>Epok</th><th>Kännetecken</th><th>Minnesbild</th></tr>
+<tr><td>Förhistorisk tid</td><td>Ingen skrift. Vi vet saker genom arkeologi. Jägare–samlare → jordbruk (neolitiska revolutionen ca 10 000 f.Kr).</td><td>🦴 En stenyxa i jorden</td></tr>
+<tr><td>Forntiden</td><td>Flodkulturer (Mesopotamien, Egypten, Indus, Kina), städer, skrift ca 3200 f.Kr, lagar.</td><td>📜 Lertavla vid en flod</td></tr>
+<tr><td>Antiken</td><td>Grekland och Rom. Demokrati i Aten (för fria män), filosofi, romerska riket. Slutar när Västrom faller 476.</td><td>🏛️ Marmorpelare</td></tr>
+<tr><td>Medeltiden</td><td>Feodalism, ståndssamhälle, katolska kyrkan mäktig, jordbruk dominerar.</td><td>🏰 Borg bredvid en kyrka</td></tr>
+<tr><td>Renässansen</td><td>”Pånyttfödelse” av antikens ideal, humanism, boktryckarkonsten (Gutenberg ca 1450), upptäcktsresor, reformationen.</td><td>🎨 Konstnär som ritar en grekisk staty</td></tr>
+<tr><td>Upplysningen</td><td>Förnuft, vetenskap, kritik av kyrka och kungamakt, idéer om frihet och rättigheter (Locke, Montesquieu, Rousseau). Leder till amerikanska och franska revolutionen.</td><td>💡 Glödlampa som tänds i huvudet</td></tr>
+</table>
+<h3>Problematisering – epoker är efterhandskonstruktioner</h3>
+<div class="memo"><span class="mem">✂️</span><b>Minnesbild – saxen:</b> Historien är ett långt rep. Det är historiker i efterhand som klipper det i bitar. Den som håller i saxen bestämmer var det klipps – och varför.</div>
+<ul>
+<li><b>Ingen levde ”på medeltiden”.</b> Ordet skapades av renässansens humanister som ville framhäva sin egen tid: den ”mörka” tiden <i>mellan</i> den fina antiken och deras egen pånyttfödelse. Namnet är alltså en värdering.</li>
+<li><b>Gränserna är olika på olika platser.</b> Medeltiden i Europa börjar ca 500, men i Sverige räknas den från ca 1050 (kristnandet) till 1521 (Gustav Vasa). Antiken ”fanns” inte i Norden.</li>
+<li><b>Eurocentrism:</b> Indelningen utgår från Europas historia. Den passar dåligt på t.ex. Kina eller Afrika.</li>
+<li><b>Jämförelse – Kina:</b> Kinesisk historia delas traditionellt in efter <b>dynastier</b> (Han, Tang, Song, Ming, Qing). Där är det makten – vilken härskarsläkt som styr – som avgör indelningen, inte kultur eller religion. <b>Islamisk tideräkning</b> börjar år 622 (Muhammeds flykt till Medina). Tidsindelningar speglar alltså vad en kultur tycker är viktigt.</li>
+</ul>
+<h3>Varför infördes ”vikingatid” i slutet av 1800-talet?</h3>
+<ul>
+<li>Ordet <b>vikingatid</b> användes inte av människorna på 800–1000-talet. Det etablerades av skandinaviska arkeologer och historiker under 1800-talets andra hälft.</li>
+<li><b>Nationalism och nationalromantik:</b> 1800-talet var nationalstaternas århundrade. Sverige hade förlorat Finland 1809 och var inte längre en stormakt. Man behövde en <b>stolt gemensam ursprungsberättelse</b> – modiga, fria nordbor.</li>
+<li><b>Arkeologin växte:</b> nya fynd och ett nytt sätt att dela in forntiden (sten-, brons-, järnålder) gav en plats för en ”vikingaperiod”.</li>
+<li><b>Historiebruk:</b> Bilden av vikingen (t.ex. hornhjälmar, som de inte hade) är till stor del 1800-talets skapelse och har använts i konst, reklam och politik – även av extremister.</li>
+</ul>
+<div class="memo"><b>Seminariemening (A):</b> ”Epokindelningar är inte fel, de är verktyg som gör historien hanterbar. Men de säger lika mycket om tiden när de skapades som om tiden de beskriver – vikingatiden visar 1800-talets nationalism.”</div>`},
+{k:"B",t:"Industrialisering och demokratisering 1800–1900-tal",h:`
+<h3>Industriella revolutionen i Storbritannien (från ca 1750)</h3>
+<div class="memo"><span class="mem">🚂</span><b>Minnesbild – ångloket KOKAT:</b> <b>K</b>ol och järn · <b>O</b>mvandlat jordbruk (mer mat, fler människor, färre behövs på landet) · <b>K</b>olonier och kapital (råvaror som bomull, marknader, pengar – även från slavhandeln) · <b>A</b>rbetskraft (befolkningsökning) · <b>T</b>eknik (spinnmaskiner, James Watts förbättrade ångmaskin 1769).</div>
+<p><b>Följder:</b> fabriker, urbanisering, arbetarklass och borgarklass, dåliga arbetsvillkor och barnarbete, men på lång sikt ökat välstånd. Även miljöförstöring och ökat resursutnyttjande (kol → klimatförändringar idag).</p>
+<h3>Sverige – sent men snabbt (genombrott ca 1870–1890)</h3>
+<table>
+<tr><th>Förutsättningar</th><th>Följder</th></tr>
+<tr><td>
+• Skiftesreformer (storskifte 1757, enskifte 1803, laga skifte 1827) → effektivare jordbruk, byarna splittras<br>
+• Befolkningsökning → ”freden, vaccinet och potäterna” (Esaias Tegnér)<br>
+• Råvaror: skog, järnmalm, vattenkraft<br>
+• Järnvägen (stambanor från 1850-talet)<br>
+• Export till Europa (trä, järn), sedan uppfinningar: separatorn, kullagret, telefonen (L.M. Ericsson)</td>
+<td>
+• Urbanisering och arbetarklass<br>
+• Utvandring: drygt en miljon svenskar till främst USA ca 1850–1930<br>
+• <b>Folkrörelser:</b> väckelserörelsen, nykterhetsrörelsen, arbetarrörelsen (SAP 1889, LO 1898), kvinnorörelsen<br>
+• Storstrejken 1909<br>
+• Krav på rösträtt → demokratisering</td></tr>
+</table>
+<h3>Demokratiseringen i Sverige</h3>
+<div class="memo"><span class="mem">🗳️</span><b>Minnesbild – trappan till riksdagen:</b> 1866 tvåkammarriksdag (ståndsriksdagen bort, men rösträtt efter inkomst) → 1909 rösträtt för män till andra kammaren (med villkor) → 1918–1921 allmän och lika rösträtt för män och kvinnor → 1921 första valet där kvinnor röstar och fem kvinnor väljs in.</div>
+<p><b>Varför då?</b> Folkrörelserna hade tränat människor i demokrati (möten, stadgar, omröstningar). Arbetarrörelsen och rösträttsrörelsen (LKPR, 1903) pressade. 1917–1918: hungerkravaller, ryska revolutionen och revolutionen i Tyskland – högern var rädd för revolution även i Sverige och gick med på reformer. <b>Kontinuitet:</b> samer, personer på fattigvård och i konkurs fick inte alltid rösta direkt.</p>
+<h3>Globala förändringsprocesser</h3>
+<div class="grid">
+<div class="card" style="margin:0"><b>🌍 Kolonialism och imperialism</b><br>Europeiska stater tog kontroll över Afrika och Asien. Berlinkonferensen 1884–85 delade upp Afrika. Motiv: råvaror, marknader, prestige, rasistiska idéer om ”civilisering”. Följder: utsugning, våld (t.ex. Kongo), gränser som orsakar konflikter än idag. Avkolonisering efter 1945 (Indien 1947, många afrikanska länder runt 1960).</div>
+<div class="card" style="margin:0"><b>⛓️ Diktaturer och folkmord</b><br>Första världskriget → instabilitet → diktaturer: Stalin (Sovjet), Mussolini, Hitler. Folkmord: armeniska folkmordet 1915, Förintelsen (ca 6 miljoner judar samt romer m.fl.), senare Kambodja och Rwanda 1994. Folkmord kräver både idéer (rasism) och strukturer (statsmakt, krig).</div>
+<div class="card" style="margin:0"><b>🕊️ Fredssträvanden och samarbete</b><br>Nationernas förbund 1920 (misslyckades), FN 1945, FN:s allmänna förklaring om de mänskliga rättigheterna 10 dec 1948, europeiskt samarbete som blev EU. Mål: aldrig mer världskrig.</div>
+<div class="card" style="margin:0"><b>📈 Välstånd och resursutnyttjande</b><br>Livslängd och inkomster har ökat enormt sedan 1800. Men fördelningen är ojämlik (globalt nord/syd) och fossila bränslen har orsakat klimatförändringar. Samma process ger både vinnare och förlorare.</div>
+<div class="card" style="margin:0"><b>🚢 Migration</b><br>Svensk utvandring till USA, urbanisering inom länder, tvångsmigration (slavhandeln), flyktingar efter krigen. Migration både påverkas av och driver förändring.</div>
+<div class="card" style="margin:0"><b>♀️ Jämställdhet och mänskliga rättigheter</b><br>Rösträtt för kvinnor (Nya Zeeland 1893, Finland 1906, Sverige 1921), medborgarrättsrörelsen i USA, HBTQ-rättigheter (homosexualitet avkriminaliserat i Sverige 1944). Rättigheter har ofta vunnits genom kamp.</div>
+</div>
+<h3>Förändrade maktförhållanden – olika förklaringar till varför Europa tog ledningen</h3>
+<p>Runt år 1500 var Kina och Osmanska riket minst lika rika och mäktiga som Europa. Runt 1900 styrde Europa stora delar av världen. <b>Varför?</b> Här är fyra tolkningar du kan jämföra:</p>
+<table>
+<tr><th>Tolkning</th><th>Förklaring</th><th>Typ</th><th>Svaghet</th></tr>
+<tr><td><b>Geografi</b> (Jared Diamond)</td><td>Eurasien hade bra grödor, tamdjur och öst–västlig utsträckning som spred kunskap. Europas splittrade geografi gav konkurrens mellan stater.</td><td>Struktur, materialism</td><td>Förklarar Eurasien mot andra kontinenter, men inte varför Europa gick förbi Kina.</td></tr>
+<tr><td><b>Kol och kolonier</b> (Kenneth Pomeranz, ”den stora divergensen”)</td><td>Europa (Storbritannien) hade tur: kol nära ytan och kolonier i Amerika som gav mark och råvaror.</td><td>Struktur, materialism</td><td>Kan underskatta institutioner och idéer.</td></tr>
+<tr><td><b>Idéer och kultur</b> (Max Weber m.fl.)</td><td>Protestantisk arbetsmoral, vetenskapliga revolutionen och upplysningen skapade nytänkande.</td><td>Idealism</td><td>Riskerar att bli eurocentrisk – ”vi var smartare”.</td></tr>
+<tr><td><b>Ekonomi och klass</b> (Karl Marx)</td><td>Kapitalismen och borgarklassens jakt på vinst drev på industrialisering och imperialism.</td><td>Struktur, materialism</td><td>Underskattar enskilda aktörer och idéer som nationalism.</td></tr>
+</table>
+<div class="memo"><b>Exempel på A-svar:</b> ”Jag förordar Pomeranz förklaring om kol och kolonier, eftersom den förklarar varför just Storbritannien och inte Kina industrialiserades först. Men den räcker inte ensam: utan upplysningens vetenskapliga tänkande hade kolet inte använts i ångmaskiner. Så det materiella gav möjligheten, idéerna hjälpte till att utnyttja den. Idag ser vi maktförhållandena förändras igen när Kina industrialiserats – det talar för att det inte handlade om att européer var 'bättre' utan om förutsättningar.”</div>`},
+{k:"C",t:"Långsiktiga förändringsprocesser – kontinuitet och förändring",h:`
+<h3>👶 Befolkningsutveckling – den demografiska transitionen</h3>
+<svg viewBox="0 0 600 220" width="100%" font-family="system-ui" font-size="12">
+<rect x="40" y="20" width="130" height="160" fill="#f1f1f1"/><rect x="170" y="20" width="130" height="160" fill="#ffe8dc"/><rect x="300" y="20" width="130" height="160" fill="#e3f0f2"/><rect x="430" y="20" width="130" height="160" fill="#efe7f6"/>
+<text x="105" y="36" text-anchor="middle" font-weight="700">Fas 1</text><text x="235" y="36" text-anchor="middle" font-weight="700">Fas 2</text><text x="365" y="36" text-anchor="middle" font-weight="700">Fas 3</text><text x="495" y="36" text-anchor="middle" font-weight="700">Fas 4</text>
+<path d="M40 60 L170 60 L240 65 L300 75 L360 130 L430 150 L560 152" fill="none" stroke="#8a3b12" stroke-width="3"/>
+<path d="M40 64 L130 62 L170 70 L240 125 L300 140 L430 150 L560 150" fill="none" stroke="#1d5c63" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="50" y="54" fill="#8a3b12">födda</text><text x="190" y="140" fill="#1d5c63">döda</text>
+<text x="105" y="200" text-anchor="middle">Båda höga</text><text x="235" y="200" text-anchor="middle">Döda sjunker → ökning</text><text x="365" y="200" text-anchor="middle">Födda sjunker</text><text x="495" y="200" text-anchor="middle">Båda låga</text>
+</svg>
+<p><b>Sverige:</b> dödligheten började sjunka kring 1800 (fred, vaccin mot smittkoppor, potatis, bättre jordbruk). Födelsetalen sjönk först från ca 1880 när barn inte längre behövdes som arbetskraft och barnadödligheten minskat. Under tiden växte befolkningen snabbt → utvandring och urbanisering. Många länder i Afrika är idag i fas 2–3.</p>
+<div class="memo"><span class="mem">🥔</span><b>Minnesbild:</b> Tegnérs ”freden, vaccinet och potäterna” – en fredsduva, en spruta och en potatis som tillsammans gör att fler barn överlever.</div>
+
+<h3>👑 Statsbildning</h3>
+<p>Från lokala hövdingar och kungar som reste runt → centralmakt med skatter, lagar, armé och förvaltning. <b>Sverige:</b> Gustav Vasa (kung 1523) bröt med Kalmarunionen, tog kyrkans egendomar (reformationen, Västerås riksdag 1527) och byggde en stark arvkungadöme. Under stormaktstiden (1600-talet) växte staten för att kunna föra krig. Historikern Charles Tilly menade att ”kriget skapade staten” – staten behövde pengar och soldater och byggde därför ut skatter och byråkrati.</p>
+<div class="memo"><span class="mem">🏦</span><b>Minnesbild – kassakistan och svärdet:</b> För att föra krig (svärdet) behövs pengar (kassakistan) → skatteindrivare → tjänstemän → en stark stat.</div>
+<p><b>Kontinuitet:</b> Staten har sedan dess vuxit nästan hela tiden – idag med välfärd, skola och vård. <b>Förändring:</b> makten flyttade från kung till folk (folksuveränitet).</p>
+
+<h3>🌾 Jordbrukets utveckling</h3>
+<table>
+<tr><th>När</th><th>Vad</th><th>Följd</th></tr>
+<tr><td>Ca 10 000 f.Kr (Bördiga halvmånen), ca 4000 f.Kr i Sverige</td><td>Neolitiska revolutionen: odling och tamdjur</td><td>Bofasthet, fler människor, städer, stater, ojämlikhet och skrift</td></tr>
+<tr><td>Medeltiden</td><td>Bysamhällen, tvåsäde/tresäde, plog</td><td>Överskott till adel och kyrka</td></tr>
+<tr><td>1700–1800-tal</td><td>Skiftesreformer, potatis, nya redskap</td><td>Mer mat, befolkningsökning, frigjord arbetskraft till industrin</td></tr>
+<tr><td>1900-tal</td><td>Traktorer, konstgödsel, ”gröna revolutionen”</td><td>Idag arbetar bara några procent i jordbruket i Sverige</td></tr>
+</table>
+<p><b>Lång kontinuitet:</b> I nästan 10 000 år arbetade de flesta människor med jordbruk – det är först de senaste ca 150 åren som det har förändrats i Sverige.</p>
+
+<h3>🤝 Synen på människors värde</h3>
+<div class="memo"><span class="mem">🧗</span><b>Minnesbild – stegen som blir ett bord:</b> Förr såg man samhället som en <b>stege</b> där Gud bestämt var du står (kung, adel, präst, bonde – ståndssamhället). Upplysningen sa att vi alla sitter vid samma <b>bord</b> med lika rättigheter. Men länge fick vissa inte plats vid bordet.</div>
+<ul>
+<li><b>Antiken:</b> slaveri var normalt; demokratin i Aten gällde bara fria män.</li>
+<li><b>Medeltiden:</b> ståndssamhälle – ojämlikhet sågs som Guds ordning. Samtidigt: kristen tanke att alla själar är lika inför Gud.</li>
+<li><b>Upplysningen:</b> John Locke – människor har naturliga rättigheter (liv, frihet, egendom). Amerikanska självständighetsförklaringen 1776, franska deklarationen 1789. <i>Men</i> slavar och kvinnor räknades ofta inte – Olympe de Gouges skrev därför en deklaration om kvinnans rättigheter 1791.</li>
+<li><b>1800–1900-tal:</b> rasbiologi och ”vetenskaplig” rasism (Statens institut för rasbiologi i Uppsala 1922, tvångssteriliseringar i Sverige 1934–1975) – och Förintelsen som det extremaste resultatet.</li>
+<li><b>Efter 1945:</b> FN:s förklaring om de mänskliga rättigheterna 1948 – alla människor är födda fria och lika i värde.</li>
+</ul>
+<p><b>Viktig poäng:</b> utvecklingen är <b>inte</b> en rak linje framåt. Upplysningens idéer om lika värde och 1800-talets rasism växte fram samtidigt.</p>
+
+<h3>⚡ Synen på makt</h3>
+<p>Från <b>makt från Gud</b> (envälde, t.ex. Ludvig XIV, Karl XI) → <b>maktdelning</b> (Montesquieu: lagstiftande, verkställande, dömande) → <b>folksuveränitet</b> (”all offentlig makt utgår från folket”, den svenska regeringsformen). Men 1900-talets diktaturer visar att utvecklingen kan gå bakåt.</p>
+
+<h3>⚧ Könsmönster</h3>
+<table>
+<tr><th>Förändring</th><th>Kontinuitet</th></tr>
+<tr><td>
+• Husbondeväldet: mannen bestämde över hustru och tjänstefolk<br>
+• 1845 lika arvsrätt för söner och döttrar<br>
+• 1858–1884 blir ogifta kvinnor stegvis myndiga<br>
+• Fredrika Bremers roman ”Hertha” (1856) väckte debatt<br>
+• 1921 rösträtt och gifta kvinnor blir myndiga<br>
+• 1960–70-tal: p-piller, särbeskattning 1971, föräldraförsäkring 1974, fri abort 1975</td>
+<td>
+• Kvinnor gör fortfarande mer obetalt hemarbete<br>
+• Löneskillnader och könsuppdelad arbetsmarknad (vård vs teknik)<br>
+• Män har oftare de högsta posterna i näringslivet<br>
+• Idéer om ”manligt” och ”kvinnligt” lever kvar</td></tr>
+</table>
+<p><b>Förklaringar:</b> Strukturellt – industrialiseringen och senare tjänstesamhället behövde kvinnors arbetskraft, och välfärdsstaten (förskolor) gjorde det möjligt. Aktörer – kvinnorörelsen och enskilda kämpade för förändringarna.</p>`},
+{k:"D",t:"Människor som försökte förändra – källor och perspektiv",h:`
+<p>Kursplanen vill att du kan använda källor som visar <b>människors roll</b> i konflikter och förändringar – särskilt <b>kvinnors och mäns försök att förändra sin egen eller andras situation</b>.</p>
+<div class="grid">
+<div class="card" style="margin:0"><b>🗳️ Rösträttskvinnorna</b><br>Namninsamlingen 1913–14 med över 350 000 namnunderskrifter för kvinnlig rösträtt. Källor: tidningen <i>Rösträtt för kvinnor</i>, mötesprotokoll, affischer. Perspektiv: oftast medelklasskvinnor – vad tyckte arbetarkvinnor?</div>
+<div class="card" style="margin:0"><b>🏭 Arbetarna</b><br>Strejker (Sundsvallsstrejken 1879, storstrejken 1909, Ådalen 1931). Källor: fackliga protokoll, tidningar, polisrapporter. Tendens: arbetarpress och borgerlig press beskrev samma strejk helt olika.</div>
+<div class="card" style="margin:0"><b>✉️ Utvandrarna</b><br>Amerikabrev hem till Sverige. De beskrev ofta framgångar – kanske för att inte göra familjen orolig eller för att visa att resan var rätt beslut (tendens).</div>
+<div class="card" style="margin:0"><b>✊ Antikoloniala rörelser</b><br>Gandhi och den ickevåldsliga kampen i Indien. Källor: tal, brev, brittiska myndighetsrapporter. Fundera på vems perspektiv som dominerar i de brittiska arkiven.</div>
+</div>
+<p class="memo"><b>Seminariemening (C/A):</b> ”Ett utvandrarbrev är bra för att förstå hur en utvandrare ville framställa sitt liv, men sämre för att veta hur livet faktiskt var – då behöver vi jämföra med andra källor, t.ex. statistik.”</p>`}
+];
+document.getElementById('areas').innerHTML=AREAS.map((a,i)=>`<details ${i===0?'open':''}><summary>${a.k}. ${a.t}</summary><div>${a.h}</div></details>`).join('');
+
+/* PERSONER */
+const PEOPLE=[
+["⚙️","James Watt (1736–1819)","Förbättrade ångmaskinen 1769 så den blev användbar i fabriker.","Struktur-argument: många arbetade med ångkraft samtidigt; behovet fanns redan. Hade nog hänt ändå, men kanske senare."],
+["📕","Karl Marx (1818–1883)","Analyserade kapitalismen och klasskampen. Kommunistiska manifestet 1848. Inspirerade arbetarrörelsen – och senare diktaturer som Sovjet.","Visar hur idéer (en aktör) kan påverka miljoner människor långt efter sin död."],
+["🌹","Hjalmar Branting (1860–1925)","Ledare för Socialdemokraterna, drev rösträttsfrågan, Sveriges första socialdemokratiska statsminister 1920.","Aktör – men han kunde bara lyckas för att industrialiseringen skapat en stor arbetarklass (struktur)."],
+["📖","Fredrika Bremer (1801–1865)","Författare. Romanen ”Hertha” (1856) kritiserade att kvinnor var omyndiga och bidrog till reformer.","Exempel på hur en person kan påverka opinionen. Fredrika Bremer-förbundet (1884) bär hennes namn."],
+["🗳️","Elin Wägner (1882–1949)","Journalist och författare, aktiv i rösträttsrörelsen (LKPR), senare fredsaktivist och miljötänkare.","Visar kvinnors försök att förändra sin situation – och kopplingen till fredssträvanden."],
+["⚖️","John Locke (1632–1704)","Upplysningsfilosof: naturliga rättigheter till liv, frihet och egendom; makten kommer från folket.","Hans idéer finns i amerikanska självständighetsförklaringen – idealism som förklaring."],
+["✒️","Olympe de Gouges (1748–1793)","Skrev ”Deklarationen om kvinnans och medborgarinnans rättigheter” 1791. Avrättades under skräckväldet.","Visar att upplysningens rättigheter inte gällde alla – och att kvinnor protesterade redan då."],
+["👑","Gustav Vasa (kung 1523–1560)","Lämnade Kalmarunionen, genomförde reformationen, byggde en stark centralmakt.","Statsbildning: aktör, men också del av en europeisk trend med starkare stater."],
+["🕊️","Mahatma Gandhi (1869–1948)","Ledde Indiens ickevåldsliga kamp mot britterna. Indien självständigt 1947.","Aktör – men Storbritannien var också försvagat efter andra världskriget (struktur)."],
+["⚠️","Adolf Hitler (1889–1945)","Nazistisk diktator 1933–1945. Ansvarig för andra världskriget i Europa och Förintelsen.","Klassisk diskussion: hade nazismen kommit utan Hitler? Strukturer: Versaillesfreden, depressionen, antisemitism. Aktör: hans ideologi och beslut."],
+["🌐","Eleanor Roosevelt (1884–1962)","Ledde arbetet med FN:s allmänna förklaring om de mänskliga rättigheterna 1948.","Internationellt samarbete och mänskliga rättigheter efter andra världskrigets katastrof."],
+["🏫","Kerstin Hesselgren (1872–1962)","En av de första kvinnorna i riksdagen – invald i första kammaren 1921.","Symbol för demokratins genombrott och jämställdhet."]
+];
+document.getElementById('people').innerHTML=PEOPLE.map(p=>`<div class="card" style="margin:0"><div class="mem">${p[0]}</div><b>${p[1]}</b><p>${p[2]}</p><p class="small"><b>Aktör/struktur:</b> ${p[3]}</p></div>`).join('');
+
+/* FRASER */
+const PHR=["Jag håller med dig om …, men …","Å ena sidan …, å andra sidan …","Om vi ser det ur ett aktörsperspektiv …","Ur ett strukturperspektiv blir det istället …","Den viktigaste orsaken tror jag är …, eftersom …","Det beror på vilket perspektiv man har – för arbetarna …, men för …","På kort sikt …, men på lång sikt …","Det här är ett exempel på kontinuitet, för …","Jag förordar den tolkningen eftersom …, men den missar …","En konsekvens av det som syns än idag är …","Om vi fortsätter så kan det leda till …","Hur vet vi det? Källorna kommer mest från …","Kan du utveckla vad du menar med …?","Det du säger påminner om …"];
+document.getElementById('phrases').innerHTML=PHR.map(p=>`<span class="phr">${p}</span>`).join('');
+
+/* FRÅGOR */
+const Q=[
+{q:"Vad var den viktigaste orsaken till industrialiseringen: tekniken, jordbruket eller kolonierna?",a:["Tekniken (ångmaskinen, spinnmaskiner) – utan uppfinningar ingen fabrik.","Det var avgörande för att produktionen kunde mekaniseras."],b:["Jordbruket och kolonierna – de skapade mat, arbetskraft, råvaror och kapital.","Utan dem hade uppfinningarna inte behövts eller kunnat användas."],E:"Industrialiseringen började i Storbritannien på 1700-talet. En orsak var ångmaskinen. En konsekvens blev urbanisering. Idag lever de flesta i städer.",C:"Jag jämför tekniken med strukturella förutsättningar och förordar jordbruket och kolonierna, eftersom de förklarar varför tekniken behövdes och kunde betala sig. James Watt förbättrade ångmaskinen, men behovet fanns redan.",A:"På kort sikt var tekniken den utlösande faktorn, men på lång sikt var det strukturerna som gjorde den möjlig. Ur de koloniserades perspektiv var industrialiseringen kopplad till utsugning – bomullen kom från slavplantager. Därför är det problematiskt att bara se den som en historia om europeiska uppfinnare. Idag ser vi liknande beroenden i globala leveranskedjor."},
+{q:"Fick Sverige demokrati tack vare folkrörelsernas kamp (aktör) eller på grund av industrialisering och omvärldens tryck (struktur)?",a:["Folkrörelserna – Branting, rösträttskvinnorna och arbetarrörelsen kämpade i decennier.","Namninsamlingar, strejker, demonstrationer."],b:["Strukturer – industrialiseringen skapade en arbetarklass, och 1917–18 års revolutioner i Ryssland och Tyskland skrämde högern.","Utan krisen hade reformen kanske dröjt."],E:"Sverige fick allmän och lika rösträtt 1918–1921. Folkrörelserna drev frågan och Hjalmar Branting var en viktig person. Idag har alla över 18 rösträtt.",C:"Jag förordar en kombination men lutar åt strukturperspektivet, eftersom beslutet kom just när rädslan för revolution var störst 1918. Men folkrörelserna hade förberett marken.",A:"Strukturen (industrialisering, krig) skapade möjligheten, men aktörerna avgjorde formen – att det blev en fredlig reform och inte en revolution. Det visar en kontinuitet: svensk politik präglas än idag av kompromisser. Samtidigt fick inte alla rösta 1921 (t.ex. personer på fattigvård), så demokratiseringen var en process, inte en händelse. För framtiden: demokrati kan inte tas för given – den har vunnits och kan förloras."},
+{q:"Varför tog Europa makten över stora delar av världen under 1800-talet?",a:["Materiella förklaringar: kol, kolonier, geografi (Pomeranz, Diamond).","Förutsättningar snarare än att européer var 'bättre'."],b:["Idéer: vetenskapliga revolutionen, upplysningen, protestantisk arbetsmoral (Weber).","Nytt sätt att tänka gav uppfinningar och organisation."],E:"Europa koloniserade Afrika och Asien, t.ex. efter Berlinkonferensen 1884–85. Orsaker var råvaror och industrialisering. Följder är fattigdom och gränskonflikter än idag.",C:"Jag jämför Pomeranz kol-och-kolonier-förklaring med Webers idéförklaring och förordar Pomeranz, eftersom den förklarar varför Storbritannien och inte Kina gick före trots att Kina var lika utvecklat.",A:"Idéförklaringen riskerar att bli eurocentrisk, men den behövs för att förklara hur kolet användes. Nu när Kina åter är en stormakt talar det för att det handlade om förutsättningar och inte om att européer var överlägsna. Frågan har betydelse idag: tidigare kolonier kräver ursäkter och ersättning, och synen på varför vissa länder är rika påverkar biståndspolitik."},
+{q:"Är epoker som ”medeltiden” och ”vikingatiden” användbara eller vilseledande?",a:["Användbara – de gör historien överblickbar och vi kan jämföra perioder.","Alla behöver ett gemensamt språk."],b:["Vilseledande – de är efterhandskonstruktioner med värderingar (den ”mörka” medeltiden, 1800-talets nationalistiska vikingar) och passar inte utanför Europa.",""],E:"Epoker är tidsperioder som historiker delar in historien i, t.ex. antiken och medeltiden. Ordet vikingatid infördes i slutet av 1800-talet.",C:"Jag förordar att epoker är användbara men att man måste vara kritisk, eftersom ordet vikingatid skapades i en tid av nationalism efter att Sverige förlorat Finland. Kina delar istället in efter dynastier, vilket visar att indelningen beror på kultur.",A:"Epoker säger lika mycket om tiden de skapades i som om tiden de beskriver. Vikingabilden används än idag i reklam och ibland av extremister, vilket visar att periodisering kan bli historiebruk. Samtidigt vore det omöjligt att undervisa utan indelningar. I framtiden kanske vår tid får ett namn som 'den digitala tiden' eller 'klimatkrisens tid' – det beror på vad framtidens historiker tycker är viktigt."},
+{q:"Har synen på människors lika värde förändrats – eller finns det mer kontinuitet än vi tror?",a:["Förändring: från ståndssamhälle och slaveri till FN:s förklaring 1948 och lika rättigheter.",""],b:["Kontinuitet: rasism, diskriminering och ojämlikhet finns kvar. Upplysningens 'alla' gällde länge inte kvinnor, slavar eller kolonialiserade.",""],E:"Under medeltiden sågs ojämlikhet som Guds vilja. Under upplysningen skrev John Locke om naturliga rättigheter. 1948 kom FN:s förklaring om de mänskliga rättigheterna.",C:"Jag förordar att det skett en stor förändring i lagar och ideal men mindre i praktiken. Olympe de Gouges visar att kvinnor uteslöts redan 1791, och rasbiologin i Sverige på 1920-talet visar att utvecklingen inte var rak.",A:"Det är ingen rak utvecklingslinje: upplysningens idéer om lika värde och 1800-talets rasism växte fram samtidigt, och Förintelsen visar hur långt tillbaka det kan gå. Förändringen syns tydligast i formella rättigheter, kontinuiteten i attityder och ekonomisk ojämlikhet. För framtiden betyder det att mänskliga rättigheter måste försvaras – de är en idé som människor valt, inte en naturlag."},
+{q:"Vad har förändrats mest i könsmönster de senaste 200 åren – och vad har inte förändrats?",a:["Förändring: myndighet, rösträtt 1921, kvinnor i arbetslivet, föräldraförsäkring 1974, fri abort 1975.",""],b:["Kontinuitet: obetalt hemarbete, löneskillnader, könsuppdelad arbetsmarknad.",""],E:"Förr var kvinnor omyndiga under husbondeväldet. 1921 fick kvinnor rösträtt. Fredrika Bremer var en viktig person. Idag finns fortfarande löneskillnader.",C:"Jag förordar en strukturell förklaring: industrialiseringen och välfärdsstaten behövde kvinnors arbete och byggde förskolor. Men kvinnorörelsen (aktörer) drev på lagändringarna.",A:"Lagarna har förändrats snabbt, men normer förändras långsamt – det är skillnaden mellan förändring på ytan och kontinuitet på botten. Och det skiljer sig mellan klasser: arbetarkvinnor har alltid jobbat utanför hemmet. Framtiden: om utvecklingen fortsätter kan löneskillnaderna minska, men det är inte säkert – det beror på politiska val."},
+{q:"Var industrialiseringen mest positiv eller negativ – och för vem?",a:["Positiv: ökat välstånd, längre liv, utbildning, demokrati.",""],b:["Negativ: barnarbete, slum, kolonial utsugning, miljöförstöring och klimatförändringar.",""],E:"Industrialiseringen gav fabriker och städer. Det blev bättre ekonomi men dåliga arbetsvillkor. Idag har vi klimatförändringar som en följd.",C:"Jag förordar att den var positiv på lång sikt för människor i Europa, men negativ på kort sikt för arbetarna och för koloniserade folk. Det beror alltså på vilket perspektiv man väljer.",A:"Samma process gav både välstånd och resursutnyttjande. Fördelarna kom främst i rika länder medan kostnaderna (råvaruutvinning, utsläpp) delvis hamnade i andra delar av världen och hos framtida generationer. Det är en komplex koppling till nutiden: klimatkrisen är en direkt fortsättning av industrialiseringens energisystem, men även lösningen (teknik, välstånd) kommer därifrån."},
+{q:"Kan enskilda personer förändra historien?",a:["Ja – Hitler, Gandhi, Branting, Gustav Vasa fattade avgörande beslut.",""],b:["Nej – de var produkter av sin tid; strukturer gjorde dem möjliga.",""],E:"Hitler är ett exempel på en person som påverkade historien mycket. Han startade andra världskriget i Europa.",C:"Jag förordar att personer kan påverka mycket, men bara inom de ramar strukturerna ger. Hitler fick makt för att depressionen och Versaillesfreden skapade missnöje.",A:"Aktörer avgör ofta hur och när, strukturer avgör om något över huvud taget är möjligt. Gandhi lyckades delvis för att Storbritannien var försvagat efter 1945. Frågan har betydelse idag: om vi tror att bara 'stora män' styr historien osynliggör vi vanliga människors kamp – t.ex. rösträttskvinnornas namninsamling."},
+{q:"Vad förklarar befolkningsökningen – och vad betyder den för framtiden?",a:["Medicin och vaccin (struktur/teknik).",""],b:["Jordbruk, fred och bättre hygien.",""],E:"Befolkningen i Sverige ökade på 1800-talet för att färre dog – ”freden, vaccinet och potäterna”. Det ledde till utvandring.",C:"Med hjälp av den demografiska transitionen kan man förklara att dödligheten sjönk först och födelsetalen senare. Jag förordar jordbruket som viktigaste orsak eftersom mer mat påverkade alla, medan vaccin bara skyddade mot vissa sjukdomar.",A:"Modellen bygger på Europas erfarenhet och passar inte alltid andra länder – det är en kontinuitet i europeiskt perspektiv. För framtiden: världens befolkning väntas plana ut, och många rika länder har en åldrande befolkning, vilket påverkar arbetskraft och migration."},
+{q:"Hur kan vi veta något om vanliga människors liv förr? Vilka källor saknas?",a:["Det går genom kyrkböcker, domstolsprotokoll, brev och arkeologi.",""],b:["Det är svårt – de flesta källor är skrivna av rika, utbildade män.",""],E:"Historiker använder källor. Man måste vara källkritisk, t.ex. tänka på tendens – vem skrev och varför.",C:"Jag förordar att det går men kräver många olika källor. Ett utvandrarbrev har kanske tendens att visa framgång, men tillsammans med statistik och kyrkböcker kan vi få en bättre bild.",A:"Även en partisk källa är användbar för en annan fråga – ett brev som överdriver framgångar säger mycket om hur utvandrare ville uppfattas. Tystnaden i arkiven är också en källa: att kvinnor och koloniserade folk saknas visar maktförhållanden. I framtiden blir problemet det omvända – enorma mängder digitala källor som kan vara förfalskade (äkthet)."},
+{q:"Har internationellt samarbete och mänskliga rättigheter gjort världen fredligare efter 1945?",a:["Ja – inget nytt världskrig, FN, EU, avkolonisering, fler demokratier.",""],b:["Nej – folkmord i Kambodja och Rwanda, kalla kriget, krig idag.",""],E:"Efter andra världskriget bildades FN 1945 och 1948 kom förklaringen om mänskliga rättigheter. Eleanor Roosevelt ledde arbetet.",C:"Jag förordar att samarbetet gjort skillnad mellan stormakterna, eftersom inget nytt världskrig startat. Men FN kunde inte stoppa folkmordet i Rwanda 1994.",A:"Det beror på vem man frågar: för Västeuropa har perioden varit ovanligt fredlig, men inte för många länder i det globala syd där kalla kriget utkämpades genom ombudskrig. Kärnvapnens avskräckning (struktur) kan förklara freden lika mycket som FN. Framtiden: samarbetet utmanas av nya stormaktskonflikter, så det är osäkert om freden håller."}
+];
+document.getElementById('questions').innerHTML=Q.map((x,i)=>`<details><summary>${i+1}. ${x.q}</summary><div>
+<div class="side"><div class="pro"><b>Ståndpunkt 1</b><br>${x.a.filter(Boolean).join('<br>')}</div><div class="con"><b>Ståndpunkt 2</b><br>${x.b.filter(Boolean).join('<br>')}</div></div>
+<div class="lvl E"><b class="tag">E</b>${x.E}</div><div class="lvl C"><b class="tag">C</b>${x.C}</div><div class="lvl A"><b class="tag">A</b>${x.A}</div></div></details>`).join('');
+
+/* KÄLLOR */
+const SRC=[
+{t:"Källa 1 – Olympe de Gouges, 1791 (verklig källa, egen översättning)",q:"”Kvinnan föds fri och förblir lika med mannen i rättigheter.” (artikel 1 i hennes deklaration om kvinnans rättigheter)",f:["Är det en kvarleva eller berättande källa?","Vad kan den användas för att besvara?","Vilken tendens finns – och gör det den oanvändbar?"],s:"Den är en kvarleva av en politisk protest – den visar att kvinnor redan 1791 krävde samma rättigheter som männen fått 1789. Den har tydlig tendens (hon vill övertyga), men det gör den inte oanvändbar: frågan är ju vad hon tyckte. Däremot säger den inget om hur vanliga franska kvinnor tänkte. C/A: Den kan tolkas som ett tecken på att upplysningens idéer spreds brett – eller som ett tecken på hur få som tog jämställdhet på allvar, eftersom hon avrättades 1793."},
+{t:"Källa 2 – Ett Amerikabrev (påhittat övningsexempel)",q:"Ett brev från 1882 skrivet av en dräng från Småland till sina föräldrar: Här i Minnesota har jag eget land, maten är god och ingen herre bestämmer över mig. Ni borde alla komma hit.",f:["Hur kan du använda kriteriet tendens?","Vad behöver du jämföra med?"],s:"Tendens: han vill kanske visa att beslutet var rätt och övertala familjen. Tid: samtida – bra. Beroende: förstahandskälla för hans egen upplevelse. Jämför med statistik över utvandrare som återvände och med andra brev. C/A: Brevet är svagt som bevis för hur livet i USA var, men starkt som källa till varför så många valde att utvandra – brevet var i sig en orsak (”pull-faktor”) till fler utvandrare."},
+{t:"Källa 3 – Två tidningar om samma strejk (påhittat övningsexempel)",q:"Arbetartidningen: Tusentals arbetare kräver rättvis lön – fredlig och disciplinerad kamp. Den borgerliga tidningen: Strejken hotar landets ekonomi; agitatorer förleder arbetarna.",f:["Varför skiljer sig beskrivningarna?","Kan vi lita på någon av dem?"],s:"Båda har tendens från sina politiska läger. Det som båda nämner (att en stor strejk pågår) är troligen sant. Vill du veta vad som hände behöver du en tredje, mer oberoende källa (t.ex. polisrapport – som också kan ha tendens). Men tillsammans visar källorna konflikten mellan klasserna – vilket är en del av förändringsprocessen industrialisering."}
+];
+document.getElementById('sources').innerHTML=SRC.map(s=>`<details><summary>${s.t}</summary><div><div class="quote">${s.q}</div><ol>${s.f.map(f=>`<li>${f}</li>`).join('')}</ol><details><summary>Visa modellsvar</summary><div>${s.s}</div></details></div></details>`).join('');
+
+/* FLASHCARDS */
+const FC=[["Förändringsprocess","En förändring som sker över lång tid, t.ex. industrialisering eller demokratisering"],["Kontinuitet","Det som består över tid"],["Aktörsperspektiv","Historien förklaras utifrån människors val och handlingar"],["Strukturperspektiv","Historien förklaras utifrån stora system: ekonomi, teknik, geografi, befolkning"],["Materialism","Ekonomi och materiella förhållanden driver historien (Marx)"],["Idealism","Idéer, religion och tankar driver historien"],["Epok","Avgränsad tidsperiod med vissa kännetecken, skapad i efterhand"],["Periodisering","Att dela in historien i epoker"],["Eurocentrism","Att se världen och historien utifrån Europa som centrum"],["Vikingatid","Ca 800–1050 i Norden; begreppet etablerades under 1800-talets andra hälft"],["Nationalism","Idén att varje folk/nation ska ha en egen stat; stark under 1800-talet"],["Industrialisering","Övergång från jordbrukssamhälle till industrisamhälle med maskiner och fabriker"],["Urbanisering","Allt fler flyttar till städer"],["Demokratisering","Processen där makten går över till folket, t.ex. allmän rösträtt"],["Folkrörelser","Stora organisationer av vanligt folk: väckelse-, nykterhets-, arbetar-, kvinnorörelsen"],["Skiftesreformer","Jorden i byarna samlades till större ägor: storskifte 1757, enskifte 1803, laga skifte 1827"],["Imperialism","När en stat utökar sin makt över andra länder"],["Kolonialism","Att erövra, kontrollera och utnyttja områden utanför den egna staten"],["Avkolonisering","När kolonierna blev självständiga, främst efter 1945"],["Demografiska transitionen","Modell: döda sjunker först, sedan födda → befolkningsökning som sedan planar ut"],["Neolitiska revolutionen","Övergången till jordbruk ca 10 000 f.Kr"],["Statsbildning","Hur en stat med centralmakt, skatter och lagar växer fram"],["Ståndssamhälle","Samhället indelat i adel, präster, borgare och bönder"],["Husbondevälde","Mannen i hushållet bestämde över hustru, barn och tjänstefolk"],["Folksuveränitet","All makt utgår från folket"],["Mänskliga rättigheter","Rättigheter alla har; FN:s förklaring 10 dec 1948"],["Folkmord","Avsikt att förinta en folkgrupp helt eller delvis"],["Kvarleva","Källa som är en rest från det förflutna"],["Berättande källa","Källa där någon berättar om något"],["Äkthet","Är källan det den utger sig för att vara?"],["Tid (samtidighet)","Ju närmare händelsen, desto trovärdigare"],["Beroende","Bygger källan på en annan källa?"],["Tendens","Vill upphovspersonen vinkla?"],["Historiebruk","Hur historia används för olika syften, t.ex. politik eller reklam"],["Perspektiv","Utifrån vems synvinkel: klass, kön, etnicitet, generation, sexualitet"],["Konsekvens på kort/lång sikt","Följder direkt efteråt vs följder som syns efter lång tid"]];
+let fcOrder=FC.map((_,i)=>i),fcI=0;
+function fcRender(){const c=FC[fcOrder[fcI]];document.getElementById('fcf').textContent=c[0];document.getElementById('fcb').textContent=c[1];document.getElementById('fcn').textContent=(fcI+1)+' / '+FC.length;document.getElementById('fc').classList.remove('flip')}
+function fcMove(d){fcI=(fcI+d+FC.length)%FC.length;fcRender()}
+function fcShuffle(){fcOrder.sort(()=>Math.random()-.5);fcI=0;fcRender()}
+fcRender();
+
+/* QUIZ */
+const QZ=[
+["Vem skapade begreppet ”medeltiden”?",["Renässansens humanister","Munkar på medeltiden","Historiker på 1900-talet","Vikingar"],0,"Humanisterna såg tiden mellan antiken och deras egen tid som en mörk mellantid."],
+["När etablerades begreppet ”vikingatid”?",["Under 1000-talet","Under 1800-talets andra hälft","Efter andra världskriget","Under stormaktstiden"],1,"Det hängde ihop med nationalism och arkeologins framväxt."],
+["Hur delas kinesisk historia traditionellt in?",["Efter religioner","Efter dynastier","Efter sten-, brons- och järnålder","Efter världskrigen"],1,"Kejsarsläkter som Han, Tang, Song, Ming och Qing."],
+["Vilket land industrialiserades först?",["Sverige","Tyskland","Storbritannien","USA"],2,"Från ca 1750, med kol, kolonier och nya uppfinningar."],
+["När fick svenska kvinnor rösta i riksdagsval för första gången?",["1866","1909","1921","1945"],2,"Beslutet togs 1918–1919, första valet 1921."],
+["Vad innebär strukturperspektivet?",["Att stora system som ekonomi och teknik förklarar historien","Att kungar styr historien","Att källor alltid ljuger","Att historien går i cirklar"],0,"Motsatsen är aktörsperspektivet."],
+["Vilken tolkning förklarar Europas framgång med kol och kolonier?",["Max Weber","Kenneth Pomeranz","John Locke","Esaias Tegnér"],1,"”Den stora divergensen”."],
+["Vad är kontinuitet?",["Plötslig förändring","Något som består över tid","En revolution","En typ av källa"],1,"Motsatsen till förändring."],
+["I vilken fas av den demografiska transitionen ökar befolkningen snabbast?",["Fas 1","Fas 2","Fas 4","Ingen"],1,"Dödligheten har sjunkit men födelsetalen är fortfarande höga."],
+["Vad betyder källkritiska kriteriet tendens?",["Hur gammal källan är","Om källan är kopierad","Om upphovspersonen vill vinkla","Om källan är äkta"],2,"Tendens = partiskhet."],
+["Ett gammalt verktyg som hittats i jorden är en …",["berättande källa","kvarleva","sekundärkälla","tendens"],1,"Det är en rest från det förflutna."],
+["Vilken konferens delade upp Afrika mellan europeiska stater?",["Wienkongressen","Berlinkonferensen 1884–85","Versaillesfreden","Jaltakonferensen"],1,"Ingen afrikansk representant var med."],
+["När antogs FN:s allmänna förklaring om de mänskliga rättigheterna?",["1919","1945","1948","1989"],2,"10 december 1948."],
+["Vad menade Esaias Tegnér med ”freden, vaccinet och potäterna”?",["Orsakerna till befolkningsökningen","Orsakerna till industrialiseringen","Svenska exportvaror","Folkrörelsernas krav"],0,"Fler överlevde."],
+["Vilken person skrev en deklaration om kvinnans rättigheter 1791?",["Fredrika Bremer","Olympe de Gouges","Elin Wägner","Eleanor Roosevelt"],1,"Hon avrättades 1793."],
+["Vad är ett exempel på kontinuitet i könsmönster?",["Rösträtt 1921","Fri abort 1975","Kvinnor gör mer obetalt hemarbete","Föräldraförsäkring 1974"],2,"Det har bestått trots stora lagändringar."],
+["Vad visar laga skifte 1827?",["Statsbildning","Jordbrukets utveckling","Kolonialism","Demokratisering"],1,"Byarnas jord samlades i större ägor, byarna splittrades."],
+["Hur ska man säga för att nå C-nivå i en jämförelse?",["Räkna upp så många fakta som möjligt","Jämföra tolkningar, välja en och motivera","Bara säga vad läraren sagt","Undvika att ta ställning"],1,"A-nivå: motivera nyanserat och visa för och emot."]
+];
+let qsc=0,qdone=0;
+function buildQuiz(){qsc=0;qdone=0;document.getElementById('qscore').textContent=0;document.getElementById('qtot').textContent=QZ.length;const box=document.getElementById('qbox');box.innerHTML='';QZ.forEach((q,i)=>{const c=document.createElement('div');c.className='card';c.innerHTML=`<b>${i+1}. ${q[0]}</b>`;const ex=document.createElement('div');ex.className='small';q[1].forEach((o,j)=>{const b=document.createElement('button');b.className='opt';b.textContent=o;b.onclick=()=>{if(c.dataset.done)return;c.dataset.done=1;b.classList.add(j===q[2]?'ok':'no');c.querySelectorAll('.opt')[q[2]].classList.add('ok');if(j===q[2])qsc++;document.getElementById('qscore').textContent=qsc;ex.textContent=(j===q[2]?'✅ Rätt! ':'❌ ')+q[3]};c.appendChild(b)});c.appendChild(ex);box.appendChild(c)})}
+buildQuiz();
+
+/* ÖVA */
+let tId=null;
+function draw(){const x=Q[Math.floor(Math.random()*Q.length)];const d=document.getElementById('drawn');d.style.display='block';d.textContent='💬 '+x.q}
+function startT(s){stopT();let left=s;const c=document.getElementById('clock');const r=()=>{c.textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0')};r();tId=setInterval(()=>{left--;r();if(left<=0){stopT();c.textContent='⏰ Klart!'}},1000)}
+function stopT(){if(tId)clearInterval(tId);tId=null}
+
+show((location.hash||'#filmer').slice(1)&&TABS.some(t=>'#'+t[0]===location.hash)?location.hash.slice(1):'filmer');
+</script>
+</body>
+</html>
